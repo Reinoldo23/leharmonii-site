@@ -8,7 +8,7 @@
 <meta name="format-detection" content="telephone=yes">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="image" type="image/webp" href="endodontista.dra.morgane-1080.webp" imagesrcset="endodontista.dra.morgane-1080.webp 1080w, endodontista.dra.morgane.webp 1536w" imagesizes="(max-width: 900px) 100vw, 760px" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="endodontista.dra.morgane.webp" fetchpriority="high">
 <title>Tratamento de Canal em Florianópolis | Endodontista Dra. Morgane Marion</title>
 <meta name="description" content="Tratamento de Canal em Florianópolis: Dra. Morgane Marion, +15 anos de experiência e +6 mil canais. Referência em endodontia com microscopia e dentes trincados.">
 <meta name="keywords" content="dente trincado florianópolis, síndrome do dente trincado, microscopia endodontia florianópolis, tratamento de canal em florianópolis, tratamento de canal, endodontista, endodontista em florianópolis, endodontia florianópolis, dentista canal Florianópolis, endodontista perto de mim, Dra Morgane Marion, o que é tratamento de canal, tratamento de canal dói, canal no dente, tratamento de canal sessão única, retratamento de canal, especialista em tratamento de canal, Santa Mônica Florianópolis">
@@ -967,7 +967,7 @@ section,header[id]{scroll-margin-top:64px}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 .js .rv{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s ease}
 .js .rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+
 @media(max-width:800px){.hero-img img{border-radius:0}.carousel,.doc img,.card img,video,.map,.big-img{border-radius:10px}}
 
 .parcela{font-family:'Cormorant Garamond',serif;font-size:clamp(22px,3vw,30px);color:#fff!important;margin-bottom:26px}.parcela strong{color:var(--gold)}
@@ -1826,12 +1826,25 @@ html.ck-on .wa-float{display:none!important}
 .strip-estr{order:-2!important}
 .strip-estr b{font-weight:700}
 @media(max-width:600px){.strip{gap:6px!important}.strip-estr{text-align:center}.strip-estr b{font-size:min(13px,calc((100vw - 36px)/26))!important;letter-spacing:.2px;white-space:nowrap}}
+/* Celulares com "Reduzir movimento": efeitos de transição continuam, só mais suaves */
+@media(prefers-reduced-motion:reduce){
+ .js .rv{opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s ease}
+ .js .rv.in{opacity:1;transform:none}
+ .js .rv2{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
+ .js .rv2.in{opacity:1;transform:none}
+ .js .rv2.up:not(.in){transform:translateY(-16px)}
+}
+/* Capa no celular: título maior e mais destacado */
+@media(max-width:600px){
+ .hero h1 .big,.hero h1 .big .tc-ul{font-size:min(40px,calc((100vw - 66px)/9.25))!important;line-height:1.15!important;letter-spacing:-.2px}
+ .hero h1 .hero-flow{color:#1a1a1a!important;font-weight:500!important;margin-top:4px;display:inline-block}
+}
 /* Rolagem: barra de progresso dourada no topo + itens surgindo em sequência */
 .scroll-bar{position:fixed;top:0;left:0;width:100%;height:3px;background:var(--gold);transform-origin:0 50%;transform:scaleX(0);z-index:200;pointer-events:none}
 .js .rv2{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
 .js .rv2.in{opacity:1;transform:none}
 .js .rv2.up:not(.in){transform:translateY(-28px)}
-@media(prefers-reduced-motion:reduce){.js .rv2{opacity:1;transform:none}.scroll-bar{display:none}}
+
 </style>
 </head>
 <body>
@@ -1840,7 +1853,7 @@ html.ck-on .wa-float{display:none!important}
 
 <!-- CAPA -->
 <header class="hero" id="inicio">
-  <div class="hero-img"><img src="endodontista.dra.morgane-1080.webp" srcset="endodontista.dra.morgane-1080.webp 1080w, endodontista.dra.morgane.webp 1536w" sizes="(max-width: 900px) 100vw, 760px" alt="Dra. Morgane Marion, endodontista em Florianópolis, sorrindo ao lado do microscópio operatório na Le Harmonii" title="Dra. Morgane Marion – Endodontista em Florianópolis" fetchpriority="high" decoding="async" width="1536" height="730"></div>
+  <div class="hero-img"><img src="endodontista.dra.morgane.webp" alt="Dra. Morgane Marion, endodontista em Florianópolis, sorrindo ao lado do microscópio operatório na Le Harmonii" title="Dra. Morgane Marion – Endodontista em Florianópolis" fetchpriority="high" decoding="async" width="1536" height="730"></div>
   <div class="hero-c">
     <h1><span class="big"><span class="tc-ul">Tratamento de Canal</span></span> <span class="hero-flow">em Florianópolis<br class="brd"> com <span class="hl mo-ul">Microscopia Operatória</span>.</span></h1>
     <div class="hero-cred hero-cred-top"><p><strong>Dra. Morgane Marion</strong> <small>(CRO 13142)</small>,<br><strong class="phd">PhD</strong>, Especialista, Mestre e Doutora em Endodontia pela UFSC.<br><span class="cred-15">Mais de 15 anos de experiência, estudo e dedicação.</span></p></div>
