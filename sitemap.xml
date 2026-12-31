@@ -1,20 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://www.leharmonii.com.br/</loc>
-    <lastmod>2026-11-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.leharmonii.com.br/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.leharmonii.com.br/en/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.leharmonii.com.br/de/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://www.leharmonii.com.br/ru/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leharmonii.com.br/"/>
+    <loc>https://www.leharmonii.com.br/tratamento-de-canal-florianopolis</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image>
+      <image:loc>https://www.leharmonii.com.br/endodontista.dra.morgane.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.leharmonii.com.br/dra-morgane-perfil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.leharmonii.com.br/dra-morgane-microscopio.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.leharmonii.com.br/com-microscopio.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.leharmonii.com.br/espaco1.webp</image:loc>
+    </image:image>
   </url>
-  <url><loc>https://www.leharmonii.com.br/tratamento-de-canal-florianopolis</loc><lastmod>2026-11-12</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.leharmonii.com.br/urgencia-odontologica-florianopolis</loc><lastmod>2026-11-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.leharmonii.com.br/limpeza-dental-florianopolis</loc><lastmod>2026-11-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.leharmonii.com.br/clareamento-dental-florianopolis</loc><lastmod>2026-11-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.leharmonii.com.br/restauracoes-coroa-ceramica-onlays-florianopolis</loc><lastmod>2026-11-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.leharmonii.com.br/placa-bruxismo-apneia-ronco-florianopolis</loc><lastmod>2026-11-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
